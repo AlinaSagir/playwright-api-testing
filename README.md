@@ -1,4 +1,5 @@
 # 🔌 REST API Testing Framework / Restful-Booker
+[![Playwright Tests](https://github.com/AlinaSagir/playwright-api-testing/actions/workflows/playwright.yml/badge.svg)](https://github.com/AlinaSagir/playwright-api-testing/actions/workflows/playwright.yml)
 
 Набор автоматизированных тестов для REST API сервиса бронирования [Restful-Booker](https://restful-booker.herokuapp.com/), построенный на базе **Playwright (`APIRequestContext`)** без запуска браузера.
 
